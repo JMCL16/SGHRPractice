@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8S7lpup0Nbw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jefer\\RiderProjects\\SGHRPractice\\SGHR.Web\\SGHR.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jefer\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\jefer\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
